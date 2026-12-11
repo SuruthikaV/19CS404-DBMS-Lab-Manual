@@ -1,4 +1,11 @@
 # ER Diagram Workshop – Submission Template
+
+## Objective
+To understand and apply ER modeling concepts by creating ER diagrams for real-world applications.
+
+## Purpose
+Gain hands-on experience in designing ER diagrams that represent database structure including entities, relationships, attributes, and constraints.
+
 ---
 
 # Scenario A: City Fitness Club Management
@@ -82,3 +89,20 @@ A popular restaurant wants to manage reservations, orders, and billing.
 
 ### Entities and Attributes
 <img width="669" height="401" alt="image" src="https://github.com/user-attachments/assets/a02aa736-166c-4189-9829-a86239a4caa9" />
+
+### Relationships and Constraints
+<img width="667" height="358" alt="image" src="https://github.com/user-attachments/assets/20f80691-a186-4e21-9976-dd598ebf0a65" />
+
+### Assumptions
+- A customer can make multiple reservations, but each reservation belongs to only one customer.
+- Every reservation is assigned to one table and one waiter.
+- Each reservation generates one bill, and an order can contain multiple dishes.
+---
+
+## Instructions for Students
+
+1. Complete **all three scenarios** (A, B, C).  
+2. Identify entities, relationships, and attributes for each.  
+3. Draw ER diagrams using **draw.io / diagrams.net** or hand-drawn & scanned.  
+4. Fill in all tables and assumptions for each scenario.  
+5. Export the completed Markdown (with diagrams) as **a single PDF**
